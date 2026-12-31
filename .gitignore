@@ -1,0 +1,12 @@
+# Local data and generated files
+week.md
+week-card.ini
+week-card.log
+images/
+archive/
+*.tmp
+*.exe
+*.pdb
+bin/
+obj/
+.vs/
